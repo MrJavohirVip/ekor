@@ -1,0 +1,24 @@
+body{
+    background-color: #EBEDF0;
+}
+
+.top__bottom {
+    padding: 20px 5px;
+   
+}
+.top {
+    display: flex;
+    align-items: center;
+}
+.top__ul {
+    display: flex;
+    margin-left: 40px;
+    gap: 35px;
+}
+.telegram__whatsapp {
+    margin-left: 40px;
+    gap: 0px;
+}
+.top__number {
+   margin-left: 40px;
+}

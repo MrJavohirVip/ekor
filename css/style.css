@@ -1,0 +1,264 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+body {
+  background-color: #EBEDF0;
+}
+
+.top__bottom {
+  padding: 20px 5px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+}
+
+.top__ul {
+  display: flex;
+  margin-left: 40px;
+  gap: 35px;
+}
+
+.telegram__whatsapp {
+  margin-left: 40px;
+  gap: 0px;
+}
+
+.top__number {
+  margin-left: 40px;
+}
+
+.bottom {
+  background-color: #203686;
+  padding: 20px 30px;
+  margin-top: 25px;
+}
+
+.ninelogo__text {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search__input {
+  margin-left: 30px;
+  border-radius: 8px;
+  padding: 10px 80px;
+  border: 2px solid white;
+}
+
+.nearnine__text {
+  color: white;
+}
+
+.need__pleace {
+  display: flex;
+}
+
+.need__iteams {
+  display: flex;
+  margin-left: 120px;
+  color: white;
+}
+
+.items__text3 {
+  margin-left: 100px;
+}
+
+.first {
+  margin-top: 20px;
+}
+
+.first__wrapper {
+  background-color: #6BA252;
+  border-radius: 20px;
+  display: flex;
+  background-image: url(./../../images/korzina\ iteam\ real.svg);
+  background-repeat: no-repeat;
+  background-position: calc(50% + 400px) bottom;
+  background-size: 580px;
+}
+
+.texts__button {
+  margin-left: 40px;
+  font-family: Montserrat, sans-serif;
+  font-weight: 600;
+}
+
+.first__big {
+  margin-top: 40px;
+  color: white;
+  font-size: 50px;
+  font-weight: 550;
+}
+
+.second__small {
+  margin-top: 20px;
+  color: white;
+}
+
+.take {
+  margin-top: 30px;
+  color: #203686;
+  background-color: #FFED32;
+  padding: 15px 100px;
+  border-radius: 10px;
+  border: 2px solid #FFED32;
+  margin-bottom: 75px;
+}
+
+.second {
+  margin-top: 20px;
+}
+
+.second__ul {
+  display: flex;
+  gap: 10px;
+}
+
+.second__li {
+  padding: 0px 74px;
+  background-color: white;
+  border-radius: 20px;
+}
+
+.li1, .li2 {
+  display: flex;
+}
+
+.li__text1 {
+  color: #203686;
+  margin-top: 20px;
+}
+
+.p__small {
+  color: #203686;
+}
+
+.p__picture {
+  margin-top: 25px;
+}
+
+.phone__picture {
+  margin-left: 20px;
+}
+
+.li__text2 {
+  color: #203686;
+  margin-top: 20px;
+}
+
+.p__small2 {
+  color: #203686;
+}
+
+.when {
+  color: #203686;
+  padding: 8px 15px;
+  background-color: #FFED32;
+  border: 2px solid #FFED32;
+  border-radius: 12px;
+  margin-top: 100px;
+}
+
+.chop__fish {
+  margin-top: 50px;
+}
+
+.li__text3 {
+  color: #203686;
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.p__small3 {
+  color: #203686;
+  margin-top: 10px;
+}
+
+.big__car {
+  margin-top: 20px;
+}
+
+.third {
+  margin-top: 80px;
+}
+
+.third__big {
+  color: #203686;
+  margin-left: 750px;
+  font-size: 30px;
+}
+
+.fish__list {
+  display: flex;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.fish__item {
+  width: 400px;
+  height: 300px;
+}
+
+.strong1 {
+  color: #203686;
+  margin-top: 15px;
+}
+
+.nostrong {
+  color: #203686;
+  margin-top: 5px;
+}
+
+.strong2 {
+  color: #203686;
+  margin-top: 15px;
+}
+
+.strong3 {
+  color: #203686;
+  margin-top: 15px;
+}
+
+.nostrong3 {
+  color: #203686;
+  margin-top: 5px;
+}
+
+.strong4 {
+  color: #203686;
+  margin-top: 15px;
+}
+
+.nostrong4 {
+  color: #203686;
+  margin-top: 5px;
+}/*# sourceMappingURL=style.css.map */

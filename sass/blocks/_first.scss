@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.first {
+    margin-top: 20px;
+    
+}
+.first__wrapper {
+    background-color: #6BA252;
+    border-radius: 20px;
+    display: flex;
+    background-image: url(./../../images/korzina\ iteam\ real.svg);
+    background-repeat: no-repeat;
+    background-position: calc(50% + 400px) bottom;
+    background-size: 580px;
+}
+.texts__button {
+    margin-left: 40px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+}
+.first__big {
+    margin-top: 40px;
+    color: white;
+    font-size: 50px;
+    font-weight: 550;
+}
+.second__small {
+    margin-top: 20px;
+    color: white;
+}
+.take {
+    margin-top: 30px;
+    color: #203686;
+    background-color: #FFED32;
+    padding: 15px 100px;
+    border-radius: 10px;
+    border: 2px solid #FFED32;
+    margin-bottom: 75px;
+}
